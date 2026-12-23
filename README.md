@@ -44,6 +44,10 @@
 *Haixing Dai, Chong Ma, Zhiling Yan, Zhengliang Liu, Enze Shi, Yiwei Li, Peng Shu, Xiaozheng Wei, Lin Zhao, Zihao Wu, Fang Zeng, Dajiang Zhu, Wei Liu, Quanzheng Li, Lichao Sun, Shu Zhang, Tianming Liu and Xiang Li* <br>
 [ArXiv 2023] [[ArXiv](https://arxiv.org/abs/2307.01187)]
 
+**SAM-Med3D: Towards General-purpose Segmentation Models for Volumetric Medical Images**
+*Haoyu Wang, Sizheng Guo, Jin Ye, Zhongying Deng, Junlong Cheng, Tianbin Li, Jianpin Chen, Yanzhou Su, Ziyan Huang, Yiqing Shen, Bin Fu, Shaoting Zhang, Junjun He, Yu Qiao* <br>
+[ArXiv 2023] [[ArXiv](https://arxiv.org/abs/2310.15161)] [[Code](https://github.com/uni-medical/SAM-Med3D)]
+
 **Self-Prompting Large Vision Models for Few-Shot Medical Image Segmentation** \
 *Qi Wu, Yuyao Zhang and Marawan Elbatel* <br>
 [DART 2023] [[Paper](https://link.springer.com/chapter/10.1007/978-3-031-45857-6_16)] [[ArXiv](https://arxiv.org/abs/2308.07624)] [[Code](https://github.com/PeterYYZhang/few-shot-self-prompt-SAM)]
